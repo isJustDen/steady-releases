@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "0.9.6",
+  "versionCode": 44,
+  "versionName": "0.9.7",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "bc3adf550e2d2c4d606bffc2ee4a4dad8aafc55471cd85523704c6da0d467ef5",
-  "notes": "Ещё 4 кота на паузе."
+  "sha256": "108f1373b9684ee3fbab051bd09766cdbde50ddc491e77554a63a6d540529b91",
+  "notes": "Temu, SHEIN, Joom проверяются как маркетплейсы; крупное фото товара проверяется целиком; новые слова про бельё."
 }
