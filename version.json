@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.2.1",
+  "versionCode": 16,
+  "versionName": "0.3.0",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "a22c3dce75ca0c54b4b6ccfe88609356808995571c92612377d7dc1eec45a437",
-  "notes": "Wildberries и AliExpress: 18+ товары распознаются по названиям на экране, без окна подтверждения возраста."
+  "sha256": "ab30f069c4f65213570c2d872bd980b05c8c18f2d7f0e0b1bb74add9983058f2",
+  "notes": "Пауза перед открытием соцсетей, лимит коротких видео подряд. Магазины: срабатывает только на списке из 15+ товаров 18+, каталог больше не закрывается."
 }
