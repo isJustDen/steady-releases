@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "0.9.7",
+  "versionCode": 45,
+  "versionName": "0.9.8",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "108f1373b9684ee3fbab051bd09766cdbde50ddc491e77554a63a6d540529b91",
-  "notes": "Temu, SHEIN, Joom проверяются как маркетплейсы; крупное фото товара проверяется целиком; новые слова про бельё."
+  "sha256": "c9839c5b8a37f15b1a7e6f429d73c97319f60197bd3f424f9d028911d804cfe6",
+  "notes": "Тестовый режим: уровень больше не сгорает в 10 раз быстрее, повторы набирают уровни."
 }
