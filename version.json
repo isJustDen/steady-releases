@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "0.8.3",
+  "versionCode": 35,
+  "versionName": "0.8.4",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "9949b0593f7b71929b35196b7fc18de5f1a9199c9348a61b867b67ce4cf59b86",
-  "notes": "Маркетплейсы: строже по словам, проверка фото товаров."
+  "sha256": "9a00288f07f89622fb6ee4e4b863f82a6f7abedc32800b3d193564bb58acfc56",
+  "notes": "Короткие видео: счёт не сбрасывается от выхода и коротких перерывов, переживает перезагрузку."
 }
