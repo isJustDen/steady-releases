@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.1.7",
+  "versionCode": 9,
+  "versionName": "0.1.8",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "f5d3ec0819d09060ad1d3b9ffcd95e5080220d4a6d1d260ea2352ccc9e706b14",
-  "notes": "Режим тестировщика снова включается и выключается сразу, кнопка сброса доступна всегда."
+  "sha256": "d3b27692eaff3f3a550867a74ebfc38fcc25f7bda3b7ff828b2f3cf6d95fa1d5",
+  "notes": "Словарь стал в несколько раз больше и учитывает сочетания слов. Защита от удаления срабатывает мгновенно, без задержки."
 }
