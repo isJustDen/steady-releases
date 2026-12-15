@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.5.3",
+  "versionCode": 23,
+  "versionName": "0.6.0",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "f03c2899005129b1d4c6ba21d15222871473c77fa84d4e1c21101a8ced52f283",
-  "notes": "Шаг «Автозапуск» в настройке можно отметить вручную кнопкой «Я включил»."
+  "sha256": "d9265495f1c38def423d0796b783035a0686be132ab5799977b8402771ec0d12",
+  "notes": "Проверка картинок на экране браузеров и лент моделью на телефоне. Снимок никуда не отправляется."
 }
