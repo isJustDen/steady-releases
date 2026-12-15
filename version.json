@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "0.1.10",
+  "versionCode": 12,
+  "versionName": "0.1.11",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "a270de0dc21be90e92eb2508e7169ee3af1995defb815054b25ba45545635a0b",
-  "notes": "Защита от удаления снова закрывает экран сразу при попытке нажать «Удалить», проверка через 0,05 с."
+  "sha256": "8ec6bf79f60c3778c8f805a18a1b6352df77b96ac37a0fc6e58ce5d197a93ee6",
+  "notes": "Уровень растёт по тяжести срабатывания и снижается постепенно: 4 → 3 → 2 → 1 → 0. На главной видно, когда уровень снизится."
 }
