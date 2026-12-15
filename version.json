@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.1.8",
+  "versionCode": 10,
+  "versionName": "0.1.9",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "d3b27692eaff3f3a550867a74ebfc38fcc25f7bda3b7ff828b2f3cf6d95fa1d5",
-  "notes": "Словарь стал в несколько раз больше и учитывает сочетания слов. Защита от удаления срабатывает мгновенно, без задержки."
+  "sha256": "d9420a2ef9599874fbda464bde3149c0058fc4176a175e15e2ff171d871e0ee3",
+  "notes": "Запрет удаления через администратора устройства: включается вместе с «Защитой настроек», снимается при её выключении."
 }
