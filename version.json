@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.1.9",
+  "versionCode": 11,
+  "versionName": "0.1.10",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "d9420a2ef9599874fbda464bde3149c0058fc4176a175e15e2ff171d871e0ee3",
-  "notes": "Запрет удаления через администратора устройства: включается вместе с «Защитой настроек», снимается при её выключении."
+  "sha256": "a270de0dc21be90e92eb2508e7169ee3af1995defb815054b25ba45545635a0b",
+  "notes": "Защита от удаления снова закрывает экран сразу при попытке нажать «Удалить», проверка через 0,05 с."
 }
