@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "0.1.12",
+  "versionCode": 14,
+  "versionName": "0.2.0",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "063c01ebe90a0613931c831113539ac20503c5611b6ac56768475ac95fad26eb",
-  "notes": "Ограничение 18+ товаров на маркетплейсах: Ozon, Wildberries, AliExpress, Яндекс Маркет, магазин Kaspi."
+  "sha256": "fcab8f6c1006fb69a259bf33e5421f635e102e97f1c7322e6f0ff0c648a81efe",
+  "notes": "Код восстановления: 16 символов, перемешанная клавиатура, выключение защиты только по коду, снятие без кода через 48 часов."
 }
