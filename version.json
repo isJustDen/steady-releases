@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "0.9.11",
+  "versionCode": 49,
+  "versionName": "0.9.12",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "d318fd1efc58765262037ea4f97ab507b416c997e7b90b74b33a9cd9e9861cdb",
-  "notes": "Закрытие через недавние быстрее. WhatsApp открывается напрямую, без выбора; если не открылся за 3 с, пауза возвращается."
+  "sha256": "9f165d9d017d8ecc4394eb1681d6930238eafd331d8aa2c9f2c44efdb4bb6d39",
+  "notes": "Пауза, прерванная звонком или кнопкой WhatsApp, возвращается сразу на любом другом экране с оставшимся временем."
 }
