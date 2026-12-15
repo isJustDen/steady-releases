@@ -1,2 +1,9 @@
-# steady-releases
-Steady APK releases
+# Steady — APK
+
+Здесь лежат только готовые сборки приложения. Приложение само проверяет `version.json` и предлагает обновиться.
+
+**Скачать последнюю версию:** [steady.apk](https://github.com/isJustDen/steady-releases/raw/main/steady.apk)
+
+| Версия | Что нового |
+|---|---|
+| 0.1.0 (1) | Первая тестовая сборка: этап 1, автообновление, защита от удаления |
