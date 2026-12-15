@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "0.7.5",
+  "versionCode": 30,
+  "versionName": "0.7.6",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "cfc44dd3727fd4737213e83ce88f437d632f73d9c259eae241b13a08a3c21b69",
-  "notes": "Исправлено: разрешение с компьютера (шаг 8) теперь выдаётся. После обновления повтори команду adb."
+  "sha256": "441d29e68031f11832d93e5d818d48a9f612dd532aab599f261ac2d34788b154",
+  "notes": "Мем-гифки на паузе, фраза и задание дня, растущее растение на главном. Исправлен выбор времени для ч/б."
 }
