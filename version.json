@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "0.8.0",
+  "versionCode": 32,
+  "versionName": "0.8.1",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "8cc94c170c38f32b9a91473ae45d91f5e8cb8fcb4dd44043d3ca59cbfd6bb4a9",
-  "notes": "10 ступеней наказаний: от паузы 20 с до 30 минут закрытия. Крупный счётчик дней с часами и минутами. Убрано смахивание из недавних."
+  "sha256": "b20a6f5d1a25961605016c89e9f25c93a68603a203127595efb25de442a3ba43",
+  "notes": "Кнопка «Позвонить» на паузе. Одно событие поднимает не больше чем на 2 ступени."
 }
