@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "0.5.1",
+  "versionCode": 21,
+  "versionName": "0.5.2",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "67b1feae7f729e58ab1f9e7952eec869d16626d653117fc59c44dcd5f368589e",
-  "notes": "Вход в Steady по отпечатку или лицу. Защита настроек работает во время звонков, при любом языке телефона, закрыты второе пространство и гостевой пользователь."
+  "sha256": "ca5aff66474d9719a5d12bb1f89405a90a00331f1efd60d4ee9ac716a1b6bf7c",
+  "notes": "Запасной вход в Steady: PIN-код или графический ключ телефона, если отпечаток не сработал."
 }
