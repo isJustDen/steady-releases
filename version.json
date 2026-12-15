@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "0.8.5",
+  "versionCode": 37,
+  "versionName": "0.9.0",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "f950758996ff7c15cc8b1efe184679e44025085eaddb3f4f83609e1b9a163fbf",
-  "notes": "Исправления по аудиту обходов: выключение только кодом или через 48 ч, сторож службы, время, VPN, звонки."
+  "sha256": "fab924ee6e8177054fa942638d20a25d96acbbe3cd9aebaa490c82c58b924eeb",
+  "notes": "Защита больше не выключается из-за ошибки (ошибка видна на главном). Новый дизайн, новая иконка, календарь, значки, шкала уровня."
 }
