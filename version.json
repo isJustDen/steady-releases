@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "0.9.5",
+  "versionCode": 43,
+  "versionName": "0.9.6",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "f00909d70543c254363643a1d91b7c2930208534c916cf919d95f32a9f6cecbc",
-  "notes": "«О приложении» Steady открывается, закрываются только опасные кнопки. Ультраэкономия: свободно при 15% и ниже, иначе обход; защита сама возвращается после неё."
+  "sha256": "bc3adf550e2d2c4d606bffc2ee4a4dad8aafc55471cd85523704c6da0d467ef5",
+  "notes": "Ещё 4 кота на паузе."
 }
