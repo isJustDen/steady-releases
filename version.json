@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.2.0",
+  "versionCode": 15,
+  "versionName": "0.2.1",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "fcab8f6c1006fb69a259bf33e5421f635e102e97f1c7322e6f0ff0c648a81efe",
-  "notes": "Код восстановления: 16 символов, перемешанная клавиатура, выключение защиты только по коду, снятие без кода через 48 часов."
+  "sha256": "a22c3dce75ca0c54b4b6ccfe88609356808995571c92612377d7dc1eec45a437",
+  "notes": "Wildberries и AliExpress: 18+ товары распознаются по названиям на экране, без окна подтверждения возраста."
 }
