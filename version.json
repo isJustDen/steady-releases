@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "0.8.4",
+  "versionCode": 36,
+  "versionName": "0.8.5",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "9a00288f07f89622fb6ee4e4b863f82a6f7abedc32800b3d193564bb58acfc56",
-  "notes": "Короткие видео: счёт не сбрасывается от выхода и коротких перерывов, переживает перезагрузку."
+  "sha256": "f950758996ff7c15cc8b1efe184679e44025085eaddb3f4f83609e1b9a163fbf",
+  "notes": "Исправления по аудиту обходов: выключение только кодом или через 48 ч, сторож службы, время, VPN, звонки."
 }
