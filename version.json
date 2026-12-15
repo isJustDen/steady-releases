@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "0.9.10",
+  "versionCode": 48,
+  "versionName": "0.9.11",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "03133bd176c73e3e93137693e60f31c32a3deb00c6ba3d431036cbd10983437f",
-  "notes": "AliExpress (версия для СНГ) теперь проверяется; магазины узнаются и по названию приложения. Смахивание карточки в недавних по положению (HyperOS)."
+  "sha256": "d318fd1efc58765262037ea4f97ab507b416c997e7b90b74b33a9cd9e9861cdb",
+  "notes": "Закрытие через недавние быстрее. WhatsApp открывается напрямую, без выбора; если не открылся за 3 с, пауза возвращается."
 }
