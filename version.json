@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "0.9.9",
+  "versionCode": 47,
+  "versionName": "0.9.10",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "0d53c78a3be072ee69294185283d09a277ac10e1919fd029b712f17f364a3d47",
-  "notes": "Закрытие приложения: на HyperOS свежая карточка в недавних смахивается по положению. В диагностику пишется строение экрана недавних."
+  "sha256": "03133bd176c73e3e93137693e60f31c32a3deb00c6ba3d431036cbd10983437f",
+  "notes": "AliExpress (версия для СНГ) теперь проверяется; магазины узнаются и по названию приложения. Смахивание карточки в недавних по положению (HyperOS)."
 }
