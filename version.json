@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "0.1.11",
+  "versionCode": 13,
+  "versionName": "0.1.12",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "8ec6bf79f60c3778c8f805a18a1b6352df77b96ac37a0fc6e58ce5d197a93ee6",
-  "notes": "Уровень растёт по тяжести срабатывания и снижается постепенно: 4 → 3 → 2 → 1 → 0. На главной видно, когда уровень снизится."
+  "sha256": "063c01ebe90a0613931c831113539ac20503c5611b6ac56768475ac95fad26eb",
+  "notes": "Ограничение 18+ товаров на маркетплейсах: Ozon, Wildberries, AliExpress, Яндекс Маркет, магазин Kaspi."
 }
