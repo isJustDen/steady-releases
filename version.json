@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "1.0.0-dnshplv",
+  "versionCode": 59,
+  "versionName": "1.0.1-dnshplv",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "ba3aaf5a3a32b3c4fd2d2fc447462522cdfae6c01af045ef99c4207ba3242bd4",
-  "notes": "Steady 1.0: новый шрифт, сброс статистики раз в 30 дней, текст в журнале скрыт до отпечатка, серые дни до начала статистики."
+  "sha256": "c02cb186ee8db37df1d03914ab3a5a281ebfcf9426bf62caa9bd9285429d74cc",
+  "notes": "Steady 1.0.1: ультраэкономия закрыта всегда (и её страница), плюс всё из 1.0: шрифт, сброс статистики, скрытый журнал."
 }
