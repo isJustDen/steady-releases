@@ -1,7 +1,7 @@
 {
-  "versionCode": 57,
-  "versionName": "0.9.20",
+  "versionCode": 58,
+  "versionName": "1.0.0-dnshplv",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "2078eff726dca9c9034cfbd172ae2098ea7cb2a83fa1fa5bd5ce9dda91f00b88",
-  "notes": "Время паузы идёт и пока ты в WhatsApp или в звонке. Смахивание из «Недавних» на HyperOS надёжнее."
+  "sha256": "ba3aaf5a3a32b3c4fd2d2fc447462522cdfae6c01af045ef99c4207ba3242bd4",
+  "notes": "Steady 1.0: новый шрифт, сброс статистики раз в 30 дней, текст в журнале скрыт до отпечатка, серые дни до начала статистики."
 }
