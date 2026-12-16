@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "0.9.16",
+  "versionCode": 54,
+  "versionName": "0.9.17",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "77911bf6adb33ec19bae79f4f71962d419205545b0bb435566e396cb85a5fdbf",
-  "notes": "APK вдвое меньше (только 64-бит ARM), обновление в приложении больше не падает. Плюс WhatsApp без выбора клона, Steady не смахивает себя, яркая карточка обновления."
+  "sha256": "8bc40c58a0e0fdc9d4ba01fc189038d74f74b09c9877692a145dd201f07596b2",
+  "notes": "Настройки компактнее: узкие переключатели времени, больше места тексту. APK 48 МБ, обновление в приложении не падает."
 }
