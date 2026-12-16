@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "0.9.12",
+  "versionCode": 50,
+  "versionName": "0.9.13",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "9f165d9d017d8ecc4394eb1681d6930238eafd331d8aa2c9f2c44efdb4bb6d39",
-  "notes": "Пауза, прерванная звонком или кнопкой WhatsApp, возвращается сразу на любом другом экране с оставшимся временем."
+  "sha256": "c9e2417ec0bd697eb34321f262abbc708ef49d00b3107fbe5d51940cb48e9731",
+  "notes": "Ч/б снова снимается после отдыха, в настройках видно, сколько осталось. Во время звонка в WhatsApp/Telegram браузеры и поиск проверяются. Меньше нагрузки на систему."
 }
