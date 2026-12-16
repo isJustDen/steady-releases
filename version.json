@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "0.9.14",
+  "versionCode": 52,
+  "versionName": "0.9.15",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "c0afa6ed60c817bdffd94295839a205ea260659f5e002b35c874914cc40e164b",
-  "notes": "Заметная карточка обновления наверху главного экрана. Steady больше не смахивает сам себя. WhatsApp с паузы без окна выбора клона."
+  "sha256": "7457a8c5c8483b10c018ecc970a351f2e068c147b4189364ba4286c5992ccc8d",
+  "notes": "Обновление внутри приложения больше не вылетает. Плюс всё из 0.9.14: яркая карточка обновления, Steady не смахивает себя, WhatsApp без выбора клона."
 }
