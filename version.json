@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "0.9.13",
+  "versionCode": 51,
+  "versionName": "0.9.14",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "c9e2417ec0bd697eb34321f262abbc708ef49d00b3107fbe5d51940cb48e9731",
-  "notes": "Ч/б снова снимается после отдыха, в настройках видно, сколько осталось. Во время звонка в WhatsApp/Telegram браузеры и поиск проверяются. Меньше нагрузки на систему."
+  "sha256": "c0afa6ed60c817bdffd94295839a205ea260659f5e002b35c874914cc40e164b",
+  "notes": "Заметная карточка обновления наверху главного экрана. Steady больше не смахивает сам себя. WhatsApp с паузы без окна выбора клона."
 }
