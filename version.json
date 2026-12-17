@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "1.2.0-dnshplv",
+  "versionCode": 63,
+  "versionName": "1.2.1-dnshplv",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "94ab13533e808f75fd95b6e9f8cb5620038af63c43056b97e1dcaecc5e3f41d4",
-  "notes": "Steady 1.2.0: лимиты только постепенные (старые 60 мин в день и 5 мин Shorts сняты, дальше шаги раз в неделю с подтверждением), ручная цель с подтверждением, кнопки паузы видны и в горизонтальном положении."
+  "sha256": "6e051572b6d947aa190bd0b9ea72303918cb470ef8bb1017536a4ca138cf73c0",
+  "notes": "Steady 1.2.1: пауза цели больше не выходит дважды; твой YouTube Premium в списке клонов."
 }
