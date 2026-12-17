@@ -1,7 +1,7 @@
 {
-  "versionCode": 63,
-  "versionName": "1.2.1-dnshplv",
+  "versionCode": 64,
+  "versionName": "1.2.2-dnshplv",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "6e051572b6d947aa190bd0b9ea72303918cb470ef8bb1017536a4ca138cf73c0",
-  "notes": "Steady 1.2.1: пауза цели больше не выходит дважды; твой YouTube Premium в списке клонов."
+  "sha256": "be9d9839c3fd6d18adbe4466e411d183b0b999db93a9fbca1b754feb80554c89",
+  "notes": "Steady 1.2.2: YouTube и его клоны теперь в отдельной группе «Видео» со своей целью; старая цель «Ленты» поделена без изменения суммы."
 }
