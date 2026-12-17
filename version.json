@@ -1,7 +1,7 @@
 {
-  "versionCode": 60,
-  "versionName": "1.1.0-dnshplv",
+  "versionCode": 61,
+  "versionName": "1.1.1-dnshplv",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "0bb0c8d996ca0f4ba5cdb0cc203795a2b13c219de6256ac77bd4625b6bfa6325",
-  "notes": "Steady 1.1.0: вкладка «Анализ» (время, запуски, разблокировки, карта по часам, короткие видео), плавные цели по группам с подтверждением; служба больше не слетает из-за смахивания; ультраэкономия считается один раз."
+  "sha256": "633a6936203bd77434cc188215b8265c9a402bbfdca24439b756698b3ff9bc33",
+  "notes": "Steady 1.1.1: клоны YouTube (YouTube Premium, ReVanced, Vanced) считаются как YouTube; сбой службы по вине системы не поднимает ступень; пауза цели не встаёт поверх звонка; служба не тормозит из-за анализа."
 }
