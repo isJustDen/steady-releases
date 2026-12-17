@@ -1,7 +1,7 @@
 {
-  "versionCode": 64,
-  "versionName": "1.2.2-dnshplv",
+  "versionCode": 65,
+  "versionName": "1.2.3-dnshplv",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "be9d9839c3fd6d18adbe4466e411d183b0b999db93a9fbca1b754feb80554c89",
-  "notes": "Steady 1.2.2: YouTube и его клоны теперь в отдельной группе «Видео» со своей целью; старая цель «Ленты» поделена без изменения суммы."
+  "sha256": "c99b56b72f5045929687a48830aeffb0662b886258aa292038d03b202ac52314",
+  "notes": "Steady 1.2.3: в окне вопроса кнопки над клавиатурой, «Готово» отправляет ответ; удаление других приложений больше не блокируется."
 }
