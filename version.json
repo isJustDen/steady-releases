@@ -1,7 +1,7 @@
 {
-  "versionCode": 95,
-  "versionName": "1.4.27-dnshplv",
+  "versionCode": 96,
+  "versionName": "1.4.28-dnshplv",
   "apk": "https://github.com/isJustDen/steady-releases/raw/main/steady.apk",
-  "sha256": "4b51e77ef6bd5bc3d60238682a3997c73f31e561d9f623f600a302c7c07ab85c",
-  "notes": "Предупреждение пишет причину и даёт «Ложное срабатывание»; названия в ленте YouTube только предупреждают; ограничения подряд считаются как одно; картинки не поднимают уровень выше 4."
+  "sha256": "0b8412a277ba824914b44e735b6d2568ee090d5027e424c414c0b1e8a7cb41cf",
+  "notes": "Закрытые приложения снова убираются из «Недавних» (ночь, окно без развлечений, 150 %)."
 }
